@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:26-12-007302@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20261211T183000Z
 DTEND:20261211T223000Z
 SUMMARY:Tournoi Challenge League Décembre 2026
@@ -32,7 +32,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:26-12-004730@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20261212T100000Z
 DTEND:20261212T140000Z
 SUMMARY:KABOOOM Challenge
@@ -54,7 +54,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:26-12-006053@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20261212T110000Z
 DTEND:20261212T150000Z
 SUMMARY:Cardmaniac League Challenge 12/26
@@ -74,7 +74,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:26-12-006538@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20261213T120000Z
 DTEND:20261213T160000Z
 SUMMARY:Défi de Ligue Décembre @Geek Factory
@@ -97,7 +97,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:26-12-002636@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20261214T173000Z
 DTEND:20261214T213000Z
 SUMMARY:League Challenge December
@@ -119,7 +119,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:26-12-005505@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20261217T180000Z
 DTEND:20261217T220000Z
 SUMMARY:League Challenge Dezember
@@ -139,7 +139,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:26-12-004773@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20261218T060000Z
 DTEND:20261218T100000Z
 SUMMARY:TCG League Challenge December - MaRo Games
@@ -158,8 +158,28 @@ X-DISTANCE-KM:7
 CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
+UID:26-12-012596@tcgcalendar
+DTSTAMP:20261205T080430Z
+DTSTART:20261219T120000Z
+DTEND:20261219T160000Z
+SUMMARY:Pokémon League Challenge @ERUPT
+DESCRIPTION:League Challenge @ Erupt Lounge\nSource: Play! Pokémon Event L
+ ocator\nhttps://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tourn
+ aments/26-12-012596/\nNavigate:\nGoogle Maps: https://www.google.com/maps/
+ dir/?api=1&destination=Erupt%20Lounge%2C%20Parkterrasse%2014%2C%203012%20B
+ ern%2C%20Switzerland\nApple Maps: https://maps.apple.com/?daddr=Erupt%20Lo
+ unge%2C%20Parkterrasse%2014%2C%203012%20Bern%2C%20Switzerland\nWaze: https
+ ://waze.com/ul?q=Erupt%20Lounge%2C%20Parkterrasse%2014%2C%203012%20Bern%2C
+ %20Switzerland&navigate=yes
+LOCATION:Erupt Lounge\, Parkterrasse 14\, 3012 Bern\, Switzerland
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/26-12-012596/
+X-DISTANCE-KM:100
+CATEGORIES:League Challenge
+END:VEVENT
+BEGIN:VEVENT
 UID:26-12-002487@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20261219T130000Z
 DTEND:20261219T170000Z
 SUMMARY:Ligue Mensuelle Fairplay Décembre
@@ -181,7 +201,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:26-12-002572@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20261219T130000Z
 DTEND:20261219T170000Z
 SUMMARY:Defi de ligue decembre
@@ -203,7 +223,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:26-12-006763@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20261222T180000Z
 DTEND:20261222T220000Z
 SUMMARY:Mr. Packhouse League Challenge
@@ -223,7 +243,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:26-12-010404@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20261228T180000Z
 DTEND:20261228T220000Z
 SUMMARY:Pokemon Herausforderung Dezember
@@ -244,8 +264,30 @@ X-DISTANCE-KM:72
 CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
+UID:26-12-012676@tcgcalendar
+DTSTAMP:20261205T080430Z
+DTSTART:20261230T181500Z
+DTEND:20261230T221500Z
+SUMMARY:Zadoys Pokemon TCG Challenge
+DESCRIPTION:League Challenge @ Zadoys Hobby & Card Store\nSource: Play! Pok
+ émon Event Locator\nhttps://www.pokemon.com/us/pokemon-trainer-club/play-
+ pokemon-tournaments/26-12-012676/\nNavigate:\nGoogle Maps: https://www.goo
+ gle.com/maps/dir/?api=1&destination=Zadoys%20Hobby%20%26%20Card%20Store%2C
+ %2055E%20Im%20Surinam%2C%204058%20Basel%2C%20Switzerland\nApple Maps: http
+ s://maps.apple.com/?daddr=Zadoys%20Hobby%20%26%20Card%20Store%2C%2055E%20I
+ m%20Surinam%2C%204058%20Basel%2C%20Switzerland\nWaze: https://waze.com/ul?
+ q=Zadoys%20Hobby%20%26%20Card%20Store%2C%2055E%20Im%20Surinam%2C%204058%20
+ Basel%2C%20Switzerland&navigate=yes
+LOCATION:Zadoys Hobby & Card Store\, 55E Im Surinam\, 4058 Basel\, Switzerl
+ and
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/26-12-012676/
+X-DISTANCE-KM:3
+CATEGORIES:League Challenge
+END:VEVENT
+BEGIN:VEVENT
 UID:27-01-000775@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270102T130000Z
 DTEND:20270102T170000Z
 SUMMARY:Défi de ligue janvier
@@ -267,7 +309,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:27-01-002807@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270109T110000Z
 DTEND:20270109T150000Z
 SUMMARY:Cardmaniac League Challenge 01/27
@@ -287,7 +329,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:27-01-004381@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270111T180000Z
 DTEND:20270111T220000Z
 SUMMARY:Pokemon Herausforderung Januar
@@ -309,7 +351,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:27-01-002585@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270114T180000Z
 DTEND:20270114T220000Z
 SUMMARY:League Challenge 2027 January
@@ -329,7 +371,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:27-01-002178@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270116T100000Z
 DTEND:20270116T140000Z
 SUMMARY:KABOOOM Challenge
@@ -351,7 +393,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:27-01-003005@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270117T120000Z
 DTEND:20270117T160000Z
 SUMMARY:Défi de Ligue janvier @Geek Factory
@@ -374,7 +416,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:27-01-003223@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270120T180000Z
 DTEND:20270120T220000Z
 SUMMARY:Ligue Mensuelle Fairplay Janvier
@@ -395,8 +437,28 @@ X-DISTANCE-KM:39
 CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
+UID:27-01-004878@tcgcalendar
+DTSTAMP:20261205T080430Z
+DTSTART:20270120T180000Z
+DTEND:20270120T220000Z
+SUMMARY:ERUPT - Pokémon TCG Challenge
+DESCRIPTION:League Challenge @ Erupt Lounge\nSource: Play! Pokémon Event L
+ ocator\nhttps://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tourn
+ aments/27-01-004878/\nNavigate:\nGoogle Maps: https://www.google.com/maps/
+ dir/?api=1&destination=Erupt%20Lounge%2C%20Parkterrasse%2014%2C%203012%20B
+ ern%2C%20Switzerland\nApple Maps: https://maps.apple.com/?daddr=Erupt%20Lo
+ unge%2C%20Parkterrasse%2014%2C%203012%20Bern%2C%20Switzerland\nWaze: https
+ ://waze.com/ul?q=Erupt%20Lounge%2C%20Parkterrasse%2014%2C%203012%20Bern%2C
+ %20Switzerland&navigate=yes
+LOCATION:Erupt Lounge\, Parkterrasse 14\, 3012 Bern\, Switzerland
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/27-01-004878/
+X-DISTANCE-KM:100
+CATEGORIES:League Challenge
+END:VEVENT
+BEGIN:VEVENT
 UID:27-01-002210@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270122T060000Z
 DTEND:20270122T100000Z
 SUMMARY:TCG League Challenge January - MaRo Games
@@ -416,7 +478,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:27-01-000803@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270123T140000Z
 DTEND:20270123T180000Z
 SUMMARY:League Challenge January
@@ -437,8 +499,30 @@ X-DISTANCE-KM:93
 CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
+UID:27-01-004894@tcgcalendar
+DTSTAMP:20261205T080430Z
+DTSTART:20270127T181500Z
+DTEND:20270127T221500Z
+SUMMARY:Zadoys Pokemon TCG Challenge Januar
+DESCRIPTION:League Challenge @ Zadoys Hobby & Card Store\nSource: Play! Pok
+ émon Event Locator\nhttps://www.pokemon.com/us/pokemon-trainer-club/play-
+ pokemon-tournaments/27-01-004894/\nNavigate:\nGoogle Maps: https://www.goo
+ gle.com/maps/dir/?api=1&destination=Zadoys%20Hobby%20%26%20Card%20Store%2C
+ %2055E%20Im%20Surinam%2C%204058%20Basel%2C%20Switzerland\nApple Maps: http
+ s://maps.apple.com/?daddr=Zadoys%20Hobby%20%26%20Card%20Store%2C%2055E%20I
+ m%20Surinam%2C%204058%20Basel%2C%20Switzerland\nWaze: https://waze.com/ul?
+ q=Zadoys%20Hobby%20%26%20Card%20Store%2C%2055E%20Im%20Surinam%2C%204058%20
+ Basel%2C%20Switzerland&navigate=yes
+LOCATION:Zadoys Hobby & Card Store\, 55E Im Surinam\, 4058 Basel\, Switzerl
+ and
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/27-01-004894/
+X-DISTANCE-KM:3
+CATEGORIES:League Challenge
+END:VEVENT
+BEGIN:VEVENT
 UID:27-02-000567@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270201T173000Z
 DTEND:20270201T213000Z
 SUMMARY:League Challenge February
@@ -460,7 +544,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:27-02-002568@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270206T120000Z
 DTEND:20270206T160000Z
 SUMMARY:Défi de Ligue février @Geek Factory
@@ -483,7 +567,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:27-02-003600@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270208T180000Z
 DTEND:20270208T220000Z
 SUMMARY:Pokemon Herausforderung Februar
@@ -505,7 +589,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:27-02-001855@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270213T100000Z
 DTEND:20270213T140000Z
 SUMMARY:KABOOOM Challenge
@@ -527,7 +611,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:27-02-002409@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270213T110000Z
 DTEND:20270213T150000Z
 SUMMARY:Cardmaniac League Challenge 02/27
@@ -547,7 +631,7 @@ CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:27-02-000545@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270213T130000Z
 DTEND:20270213T170000Z
 SUMMARY:defi de ligue février
@@ -568,8 +652,28 @@ X-DISTANCE-KM:92
 CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
+UID:27-02-003938@tcgcalendar
+DTSTAMP:20261205T080430Z
+DTSTART:20270217T180000Z
+DTEND:20270217T220000Z
+SUMMARY:ERUPT - Pokémon TCG Challenge
+DESCRIPTION:League Challenge @ Erupt Lounge\nSource: Play! Pokémon Event L
+ ocator\nhttps://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tourn
+ aments/27-02-003938/\nNavigate:\nGoogle Maps: https://www.google.com/maps/
+ dir/?api=1&destination=Erupt%20Lounge%2C%20Parkterrasse%2014%2C%203012%20B
+ ern%2C%20Switzerland\nApple Maps: https://maps.apple.com/?daddr=Erupt%20Lo
+ unge%2C%20Parkterrasse%2014%2C%203012%20Bern%2C%20Switzerland\nWaze: https
+ ://waze.com/ul?q=Erupt%20Lounge%2C%20Parkterrasse%2014%2C%203012%20Bern%2C
+ %20Switzerland&navigate=yes
+LOCATION:Erupt Lounge\, Parkterrasse 14\, 3012 Bern\, Switzerland
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/27-02-003938/
+X-DISTANCE-KM:100
+CATEGORIES:League Challenge
+END:VEVENT
+BEGIN:VEVENT
 UID:27-02-002207@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270218T181500Z
 DTEND:20270218T221500Z
 SUMMARY:League Challenge 2027 Februar
@@ -588,8 +692,30 @@ X-DISTANCE-KM:98
 CATEGORIES:League Challenge
 END:VEVENT
 BEGIN:VEVENT
+UID:27-02-003937@tcgcalendar
+DTSTAMP:20261205T080430Z
+DTSTART:20270224T181500Z
+DTEND:20270224T221500Z
+SUMMARY:Zadoys Pokemon TCG Challenge Februar
+DESCRIPTION:League Challenge @ Zadoys Hobby & Card Store\nSource: Play! Pok
+ émon Event Locator\nhttps://www.pokemon.com/us/pokemon-trainer-club/play-
+ pokemon-tournaments/27-02-003937/\nNavigate:\nGoogle Maps: https://www.goo
+ gle.com/maps/dir/?api=1&destination=Zadoys%20Hobby%20%26%20Card%20Store%2C
+ %2055E%20Im%20Surinam%2C%204058%20Basel%2C%20Switzerland\nApple Maps: http
+ s://maps.apple.com/?daddr=Zadoys%20Hobby%20%26%20Card%20Store%2C%2055E%20I
+ m%20Surinam%2C%204058%20Basel%2C%20Switzerland\nWaze: https://waze.com/ul?
+ q=Zadoys%20Hobby%20%26%20Card%20Store%2C%2055E%20Im%20Surinam%2C%204058%20
+ Basel%2C%20Switzerland&navigate=yes
+LOCATION:Zadoys Hobby & Card Store\, 55E Im Surinam\, 4058 Basel\, Switzerl
+ and
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/27-02-003937/
+X-DISTANCE-KM:3
+CATEGORIES:League Challenge
+END:VEVENT
+BEGIN:VEVENT
 UID:27-02-001895@tcgcalendar
-DTSTAMP:20261203T020908Z
+DTSTAMP:20261205T080430Z
 DTSTART:20270225T230000Z
 DTEND:20270226T030000Z
 SUMMARY:TCG League Challenge February - MaRo Games
