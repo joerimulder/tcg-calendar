@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "kdrive": {
+      "command": "npx",
+      "args": ["-y", "@infomaniak/mcp-server-kdrive@1.2.1"],
+      "env": {
+        "KDRIVE_TOKEN": "${KDRIVE_TOKEN:-set-by-network-proxy}",
+        "KDRIVE_ID": "${KDRIVE_ID:-}",
+        "NODE_USE_ENV_PROXY": "1"
+      }
+    }
+  }
+}
